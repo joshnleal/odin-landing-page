@@ -1,7 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
 * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+}
+
+html {
+    height: 100%;
+    font-family: Roboto, sans-serif ;
 }
 
 ul {
@@ -10,4 +17,83 @@ ul {
 
 a {
     text-decoration: none;
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+body {
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.header, .hero, .info, .quote, .action-box, .footer {
+    padding-inline: 100px;
+}
+
+/* Header section */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1F2937;
+    padding-block: 15px;
+}
+
+.header-title {
+    font-size: 24px;
+    color: #f9faf8;
+}
+
+ul {
+    display: flex;
+    gap: 15px;
+}
+
+/* Hero section */
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1F2937;
+    gap: 30px;
+    padding-block: 100px;
+}
+
+.hero-title {
+    font-size: 48px;
+    font-weight: 900;
+    color: #f9faf8;
+}
+
+.hero-text {
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+button {
+    background-color: #3882f6;
+    border: 2px solid #3882f6;
+    padding: 5px 20px;
+    border-radius: 8px;
+    color: #f9faf8;
+    align-self: flex-start;
+}
+
+.left {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 700px;
+    height: 200px;
+    background: gray;
+    color: #e5e7eb;
 }
