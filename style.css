@@ -31,11 +31,11 @@ body {
     padding-block: 15px;
 }
 
-.header, .hero, .info, .quote, .action-box, .footer {
+.header, .hero, .info, .quote, .action, .footer {
     padding-inline: 100px;
 }
 
-.hero, .info, .quote, .action-box {
+.hero, .info, .quote, .action {
     padding-block: 100px;
 }
 
@@ -172,3 +172,39 @@ i {
     align-self: flex-end;
 }
 
+/* Call to action section */
+
+.action {
+    display: flex;
+    justify-content: center;
+}
+
+.action-box {
+    display: flex;
+    background-color: #3882f6;
+    padding: 30px 100px;
+    border-radius: 8px;
+    gap: 60px;
+}
+
+.action-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.action-text p {
+    color: #f9faf8;
+}
+
+p#big {
+    font-weight: 900;
+}
+
+p#small {
+    font-size: smaller;
+}
+
+.action-button {
+    border: 1px solid #f9faf8;
+    align-self: center;
+}
