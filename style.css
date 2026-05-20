@@ -208,3 +208,13 @@ p#small {
     border: 1px solid #f9faf8;
     align-self: center;
 }
+
+/* Footer section */
+
+.footer {
+    background-color: #1F2937;
+    text-align: center;
+    align-items: center;
+    color: #f9faf8;
+    font-size: x-small;
+}
